@@ -24,7 +24,7 @@
 - 🧠 Currently: a **six-agent LLM pipeline** that turns messy client documents into complete regulatory dossiers, now shipped into a production platform
 - 📊 Also built a **regulatory risk forecasting model** (XGBoost + LightGBM, calibrated, SHAP) and a **monitoring tool** where every claim links to its source
 - ⚙️ Comfortable end-to-end: model → backend → deployment
-- 🎯 **Open to full-time AI/ML engineering roles from October 2026** (Europe, open to relocation)
+- 🎯 **Open to full-time AI/ML engineering roles** (Europe, open to relocation)
 
 </td>
 <td align="right" width="270">
